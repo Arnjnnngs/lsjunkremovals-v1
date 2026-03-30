@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LS JunkRemovals | Official Redesign Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-emerald: #10b981;
+            --brand-slate: #0f172a;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .hero-section { background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/3f2b87d2-b812-404e-9789-171af64418af/IMG_7542.jpeg'); background-size: cover; background-position: center; }
+        .feature-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .feature-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.15); }
+        .btn-shadow { box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.4); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex items-center gap-4">
+                    <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/6bde1d31-1579-4c72-a800-f63b4377afaa/JunkRemovalLogo2.png?format=1500w" alt="LS JunkRemovals Logo" class="h-16 w-auto">
+                    <div class="hidden lg:flex flex-col">
+                        <span class="text-xl font-bold tracking-tight text-slate-900 leading-none">LS JunkRemovals</span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] text-emerald-600 font-bold mt-1">Professional Hauling</span>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-emerald-600 transition-colors">About Us</a>
+                    <a href="#services" class="text-sm font-semibold text-slate-600 hover:text-emerald-600 transition-colors">Our Services</a>
+                    <div class="flex flex-col items-end">
+                        <a href="tel:8165539912" class="text-sm font-bold text-slate-900 hover:text-emerald-600 transition-colors">816-553-9912</a>
+                        <a href="tel:8163187089" class="text-sm font-bold text-slate-900 hover:text-emerald-600 transition-colors">816-318-7089</a>
+                    </div>
+                    <a href="#contact" class="bg-emerald-600 text-white px-7 py-3 rounded-2xl text-sm font-bold hover:bg-emerald-700 transition-all btn-shadow">
+                        Get A Free Quote
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-slate-900 p-2">
+                        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-8 space-y-4 shadow-2xl">
+            <a href="#about" class="block text-lg font-bold text-slate-900">About Us</a>
+            <a href="#services" class="block text-lg font-bold text-slate-900">Our Services</a>
+            <div class="py-2">
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Call or Text</p>
+                <a href="tel:8165539912" class="block text-lg font-bold text-emerald-600">816-553-9912</a>
+                <a href="tel:8163187089" class="block text-lg font-bold text-emerald-600">816-318-7089</a>
+            </div>
+            <a href="#contact" class="block w-full text-center bg-emerald-600 text-white py-4 rounded-2xl font-bold">Get A Free Quote</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center text-center hero-section pt-24 overflow-hidden">
+        <div class="max-w-5xl px-6 relative z-10">
+            <div class="inline-flex items-center gap-2 py-2 px-4 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold tracking-widest uppercase mb-8">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Serving Lee’s Summit & Surrounding Areas
+            </div>
+            <h1 class="text-5xl md:text-8xl font-extrabold text-white mb-8 tracking-tight leading-[1.1]">
+                Reclaim Your Space, <br/><span class="text-emerald-400">Stress-Free.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-300 mb-12 max-w-3xl mx-auto font-medium leading-relaxed">
+                Professional, transparent, and fast junk removal. We treat every home with the same respect we’d show our own. You point, we haul—it’s that simple.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="#contact" class="px-10 py-5 bg-emerald-600 text-white rounded-2xl font-bold text-lg hover:bg-emerald-700 transition-all btn-shadow hover:scale-105">
+                    Schedule Free Estimate
+                </a>
+                <a href="#services" class="px-10 py-5 bg-white/5 text-white backdrop-blur-xl border border-white/10 rounded-2xl font-bold text-lg hover:bg-white/10 transition-all hover:scale-105">
+                    View Service Packages
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce text-white/30">
+            <i class="fa-solid fa-chevron-down text-3xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="lg:w-1/2 relative">
+                    <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl group">
+                        <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/1e29c06c-45e4-4bb3-822e-65323d676921/IMG_7541.jpeg" alt="LS JunkRemovals Team" class="w-full h-auto transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="text-emerald-600 font-extrabold tracking-widest uppercase text-sm mb-6 block">About Us!</span>
+                    <h2 class="text-4xl md:text-6xl font-bold text-slate-900 mb-8 leading-tight">Professionalism in Every <span class="text-emerald-600">Haul.</span></h2>
+                    <p class="text-slate-600 text-xl leading-relaxed mb-8">
+                        Clearing out a home or office can be overwhelming. Whether you're handling a property foreclosure, downsizing for a move, or finally tackling that basement, LS JunkRemoval is here to make the process seamless.
+                    </p>
+                    <p class="text-slate-500 text-lg leading-relaxed mb-8">
+                        We founded this company on the idea that junk removal should be professional, transparent, and fast. We show up in uniform, on time, and provide up-front pricing with no hidden fees. You point, we haul—it’s that simple.
+                    </p>
+                    <p class="text-slate-500 text-lg leading-relaxed">
+                        LS JunkRemoval started with a simple goal: to provide Lee’s Summit and surrounding areas with a junk removal service that actually cares about the community. We treat every home we enter with the same respect we’d show our own.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-32 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-24">
+                <span class="text-emerald-600 font-extrabold tracking-widest uppercase text-sm mb-6 block">Our Packages</span>
+                <h2 class="text-4xl md:text-6xl font-bold text-slate-900 mb-8">Flexible Removal <span class="text-emerald-600">Options</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Small Removal -->
+                <div class="feature-card bg-white rounded-[2.5rem] border border-slate-100 shadow-sm overflow-hidden group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/3374e7a0-6e35-41f3-b704-6e826718deb0/IMG_7544.jpeg" alt="Small Removal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-4 text-slate-900">Small Removal</h3>
+                        <p class="text-slate-500 leading-relaxed mb-8">Perfect for single item pickups or clearing out a small space.</p>
+                        <a href="#contact" class="text-emerald-600 font-bold hover:underline">Book Now <i class="fa-solid fa-chevron-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Medium Removal -->
+                <div class="feature-card bg-white rounded-[2.5rem] border border-slate-100 shadow-sm overflow-hidden group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/6fb6149e-807a-4d49-a37f-b3028f9026af/IMG_0016.jpeg" alt="Medium Removal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-4 text-slate-900">Medium Removal</h3>
+                        <p class="text-slate-500 leading-relaxed mb-8">Ideal for garage cleanouts or decluttering multiple rooms.</p>
+                        <a href="#contact" class="text-emerald-600 font-bold hover:underline">Book Now <i class="fa-solid fa-chevron-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- Large Removal -->
+                <div class="feature-card bg-white rounded-[2.5rem] border border-slate-100 shadow-sm overflow-hidden group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/3f2b87d2-b812-404e-9789-171af64418af/IMG_7542.jpeg" alt="Large Removal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-4 text-slate-900">Large Removal</h3>
+                        <p class="text-slate-500 leading-relaxed mb-8">Comprehensive hauling for full estates or commercial spaces.</p>
+                        <a href="#contact" class="text-emerald-600 font-bold hover:underline">Book Now <i class="fa-solid fa-chevron-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl md:text-6xl font-bold text-white mb-8">Ready to Reclaim <br/><span class="text-emerald-400">Your Space?</span></h2>
+                    <p class="text-slate-400 text-xl mb-12">Contact us today for a free estimate. We show up in uniform, on time, and ready to haul.</p>
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-emerald-400 text-xl">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Call or Text</h4>
+                                <p class="text-slate-400 text-lg">816-553-9912</p>
+                                <p class="text-slate-400 text-lg">816-318-7089</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 w-full bg-white p-12 rounded-[3.5rem] shadow-2xl">
+                    <form class="space-y-8">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div class="space-y-3">
+                                <label class="text-xs font-extrabold uppercase tracking-widest text-slate-400">First Name</label>
+                                <input type="text" class="w-full px-6 py-5 rounded-2xl bg-slate-50 border border-slate-100 text-slate-900 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all">
+                            </div>
+                            <div class="space-y-3">
+                                <label class="text-xs font-extrabold uppercase tracking-widest text-slate-400">Last Name</label>
+                                <input type="text" class="w-full px-6 py-5 rounded-2xl bg-slate-50 border border-slate-100 text-slate-900 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all">
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <label class="text-xs font-extrabold uppercase tracking-widest text-slate-400">Email</label>
+                            <input type="email" class="w-full px-6 py-5 rounded-2xl bg-slate-50 border border-slate-100 text-slate-900 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all">
+                        </div>
+                        <div class="space-y-3">
+                            <label class="text-xs font-extrabold uppercase tracking-widest text-slate-400">Project Details</label>
+                            <textarea placeholder="Tell me about your project goals." class="w-full px-6 py-5 rounded-2xl bg-slate-50 border border-slate-100 text-slate-900 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all h-32 resize-none"></textarea>
+                        </div>
+                        <button class="w-full py-6 bg-emerald-600 text-white rounded-2xl font-extrabold text-lg hover:bg-emerald-700 transition-all btn-shadow">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <img src="https://images.squarespace-cdn.com/content/v1/69a72757cff05f4e0bb4f269/6bde1d31-1579-4c72-a800-f63b4377afaa/JunkRemovalLogo2.png?format=1500w" alt="LS JunkRemovals Logo" class="h-20 w-auto mx-auto mb-10">
+            <p class="text-slate-500 max-w-md mx-auto mb-10">Providing Lee's Summit and surrounding areas with professional junk removal that actually cares.</p>
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="https://www.instagram.com/lsjunkremovals/" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-emerald-400 hover:bg-white/10 transition-all">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+            </div>
+            <div class="pt-12 border-t border-white/5 text-sm text-slate-600">
+                <p>&copy; 2026 LS JunkRemovals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
